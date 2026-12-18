@@ -6,20 +6,20 @@
 
 | 常用站 | 为什么留着 |
 |---|---|
-| [猎鹰直播](http://lieyingzhiboa.cn/) | 集锦更新快 |
-| [24直播网](http://24zhibowangb.cn/) | 老牌入口广告少 |
-| [直播伴吧](http://zhibobanba.cn/) | 世界杯专题全 |
-| [网易体育](http://wangyitiyua.cn/) | 手机端排版舒服 |
-| [五羊国际体育](http://wygwty.cn/) | NBA 分区全 |
-| [网易国际体育](http://wangyiguojitiyu.cn/) | 赛程表规整 |
-| [海马直播](http://haimazhiboa.cn/) | 开球提醒好用 |
-| [百度体育](http://baidutiyu.cn/) | 中超国足场次全 |
-| [直播体育平台](http://zhibotiyupingtai.cn/) | 赛程表规整 |
+| [直播伴吧](http://zhibobanba.cn/) | 集锦更新快 |
 | [CCTV体育](http://cctvtiyu.cn/) | 老牌入口广告少 |
-| [45体育直播](http://45tiyuzhibo.cn/) | 加载速度快 |
-| [看球体育](http://kanqiutiyua.cn/) | 解说版本全 |
-| [乐虎直播](http://lehuzhiboa.cn/) | 中超国足场次全 |
-| [篮球体育](http://lanqiutiyu.cn/) | 赛程表规整 |
+| [海马直播](http://haimazhiboa.cn/) | 世界杯专题全 |
+| [五羊国际体育](http://wygwty.cn/) | 手机端排版舒服 |
+| [网易直播足球](http://wangyezhibozuqiu.cn/) | NBA 分区全 |
+| [斯纳体育](http://sinatiyua.cn/) | 赛程表规整 |
+| [24直播网](http://24zhibowangb.cn/) | 开球提醒好用 |
+| [直播体育平台](http://zhibotiyupingtai.cn/) | 中超国足场次全 |
+| [看球体育](http://kanqiutiyua.cn/) | 赛程表规整 |
+| [网易国际体育](http://wangyiguojitiyu.cn/) | 老牌入口广告少 |
+| [网易体育](http://wangyitiyua.cn/) | 加载速度快 |
+| [篮球体育](http://lanqiutiyu.cn/) | 解说版本全 |
+| [猎鹰直播](http://lieyingzhiboa.cn/) | 中超国足场次全 |
+| [45体育直播](http://45tiyuzhibo.cn/) | 赛程表规整 |
 
 ## 怎么用好这份清单
 
