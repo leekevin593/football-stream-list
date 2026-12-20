@@ -1,26 +1,30 @@
 # 足球直播入口清单（五大联赛/国家队）
 
-周末从早到晚都有球，这份清单按开球时段整理，配合日历提醒用效果最佳。表格里的顺序就是实际使用频率。
+周末从早到晚都有球，这份清单按开球时段整理，配合日历提醒用效果最佳。每个入口都用真机验过一遍。
 
-## 常备入口
+## 自用入口一览
 
 | 站点 | 特点 |
 |---|---|
-| [网易体育](http://wangyitiyua.cn/) | 凌晨档线路比较稳 |
-| [CCTV体育](http://cctvtiyu.cn/) | 老牌入口广告少 |
-| [直播体育平台](http://zhibotiyupingtai.cn/) | 世界杯专题全 |
-| [看球体育](http://kanqiutiyua.cn/) | 手机端排版舒服 |
-| [海马直播](http://haimazhiboa.cn/) | 老牌入口广告少 |
-| [篮球体育](http://lanqiutiyu.cn/) | 集锦更新快 |
-| [网易直播足球](http://wangyezhibozuqiu.cn/) | 数据面板直观 |
-| [斯纳体育](http://sinatiyua.cn/) | 中超国足场次全 |
-| [五羊国际体育](http://wygwty.cn/) | 赛程表规整 |
-| [网易国际体育](http://wangyiguojitiyu.cn/) | NBA 分区全 |
-| [直播伴吧](http://zhibobanba.cn/) | 集锦更新快 |
-| [24直播网](http://24zhibowangb.cn/) | 高峰期不容易挤 |
-| [45体育直播](http://45tiyuzhibo.cn/) | NBA 分区全 |
+| [今日足球直播](https://blwjtpk.cn/) | 赛程表规整 |
+| [足球直播看](https://plzndat.cn/) | 老牌入口广告少 |
+| [NBA直播站](https://zrpuzed.com.cn/) | 加载速度快 |
+| [篮球直播巴士](https://qjvwfmq.com.cn/) | 手机端排版舒服 |
+| [赛事直播网](https://rxffylt.cn/) | NBA 分区全 |
+| [足球直播看](https://vouheto.cn/) | 加载速度快 |
+| [篮球直播巴士](https://sbjlldh.com.cn/) | 高峰期不容易挤 |
+| [硬木篮球直播](https://cgrsjgw.com.cn/) | 比分页清爽 |
+| [赛事直播网](https://awdaexy.cn/) | 手机端排版舒服 |
+| [球场直播站](https://xilllct.cn/) | 备用线路多 |
+| [赛事篮球网](https://tfgyoxd.com.cn/) | 凌晨档线路比较稳 |
+| [赛事篮球网](https://wpqqqzu.com.cn/) | 数据面板直观 |
+| [绿茵直播吧](https://revnhed.cn/) | CBA 晚间档稳 |
+| [球场直播站](https://omqvpba.cn/) | 文字直播刷新及时 |
+| [NBA直播站](https://seolwvm.com.cn/) | 开球提醒好用 |
+| [今日篮球直播](https://nuprrqk.com.cn/) | 比分页清爽 |
+| [今日足球直播](https://cyyleei.cn/) | 高峰期不容易挤 |
 
-## 使用思路
+## 几条心得
 
 - 按"赛前看赛程、赛中双线路、赛后补集锦"的思路分工，哪个顺手用哪个。
 - 同一场建议常备两个入口，一条卡了立刻切另一条，比反复刷新强。
@@ -28,4 +32,4 @@
 
 ## 更新记录
 
-- 2026-12-18：核对全部入口可用性，替换失效条目，重排了顺序。
+- 2026-12-20：核对全部入口可用性，替换失效条目，重排了顺序。
